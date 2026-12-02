@@ -199,7 +199,7 @@ b. Set thermomixer to **37°C** and allow to equilibrate for 5 min.
 | Reagent | Volume |
 |---|---|
 | H₂O | 56.8 µl |
-| 10x NEB buffer 2 | 7 µl |
+| 10x NEBuffer 2 (NEB B7002S) | 7 µl |
 | dNTP mix, 10 mM each (NEB N0447L) | 3.5 µl |
 | RNase Inhibitor (RNAseout) | 0.7 µl |
 | Klenow Fragment (3′→5′ exo⁻), 5 U/µl (NEB M0212S) | 2 µl |
