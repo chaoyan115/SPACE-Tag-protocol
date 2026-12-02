@@ -61,6 +61,8 @@ Prepare all buffers fresh or as needed. Store at 4°C unless otherwise noted.
 - 1X PBS with 1.25 M Glycine
 - BD Perm/Wash Buffer (554723)
 - 40 mM EDTA
+- Klenow Fragment (3′→5′ exo⁻) (NEB M0212S, 5 U/µl), for gap filling
+- DNA Polymerase I, Large (Klenow) Fragment (NEB M0210S, 5 U/µl), for second-strand synthesis
 - ArrayIT 16-well Hybridization Cassettes (AHC1X16) or Proplate (244864, Grace Biolabs)
 
 ---
@@ -198,9 +200,9 @@ b. Set thermomixer to **37°C** and allow to equilibrate for 5 min.
 |---|---|
 | H₂O | 56.8 µl |
 | 10x NEB buffer 2 | 7 µl |
-| dNTPs | 3.5 µl |
+| dNTP mix, 10 mM each (NEB N0447L) | 3.5 µl |
 | RNase Inhibitor (RNAseout) | 0.7 µl |
-| Klenow (exo⁻) | 2 µl |
+| Klenow Fragment (3′→5′ exo⁻), 5 U/µl (NEB M0212S) | 2 µl |
 
 1. Remove buffer; add 70 µl fill-in solution. Incubate at **37°C for 30 min** without shaking.
 2. Add **100 µl of 1X T7 buffer** and incubate for 5 min at RT.
@@ -373,9 +375,9 @@ Prepare the RT mixture (70 µl/well) and pre-heat to **42°C** before use.
 |---|---|
 | 5x Maxima Buffer | 14 µl |
 | Water (RNase/DNase-free) | 40.25 µl |
-| dNTP mix (10 mM each) | 7 µl |
+| dNTP mix, 10 mM each (NEB N0447L) | 7 µl |
 | DNA primer (10 µM) | 7 µl |
-| Klenow (200 U/µl) | 1.75 µl |
+| Klenow Fragment, 5 U/µl (NEB M0210S) | 1.75 µl |
 | **Total** | **70 µl** |
 
 1. Add 70 µl of Klenow mix to each well; avoid bubbles. Cover and incubate for **1 hr at 37°C**.
